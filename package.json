@@ -1,0 +1,13 @@
+{
+  "name": "cloud-catalog",
+  "version": "1.0.0",
+  "description": "Enterprise Cloud Service Catalog built with Express",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "license": "ISC"
+}

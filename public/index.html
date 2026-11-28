@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Enterprise Cloud Service Catalog</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364); color: #fff;
+    }
+    .card {
+      background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 16px; padding: 48px 56px; text-align: center; max-width: 560px;
+      backdrop-filter: blur(8px);
+    }
+    h1 { margin: 0 0 12px; font-size: 2rem; }
+    .student { margin: 16px 0 28px; padding: 14px; background: rgba(0,0,0,0.25); border-radius: 10px; font-size: 1.1rem; }
+    .student strong { color: #ffd166; }
+    p { opacity: .85; }
+    .buttons { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+    button {
+      padding: 14px 28px; font-size: 1rem; border: none; border-radius: 8px; cursor: pointer;
+      background: #06b6d4; color: #05252b; font-weight: 600; transition: transform .15s, background .15s;
+    }
+    button:hover { background: #22d3ee; transform: translateY(-2px); }
+    button.alt { background: #ffd166; }
+    button.alt:hover { background: #ffe08f; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Enterprise Cloud Service Catalog</h1>
+    <div class="student">
+      <div><strong>Name:</strong> Joel Jake Thomas</div>
+      <div><strong>Roll Number:</strong> 264031</div>
+    </div>
+    <p>Browse the available cloud services or check system health.</p>
+    <div class="buttons">
+      <button onclick="window.location.href='/api/services'">View Services</button>
+      <button class="alt" onclick="window.location.href='/api/status'">System Status</button>
+    </div>
+  </div>
+</body>
+</html>
